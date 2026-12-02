@@ -1,9 +1,8 @@
-keepsheet 0.4.2
-- chore(deps): update dependency gradle to v9.8.2 (#108)
-- chore(deps): update plugin com.diffplug.spotless to v8.10.4 (#107)
-- chore(deps): update plugin org.jetbrains.kotlin.android to v2.4.21 (#105)
-- chore(deps): update plugin org.jetbrains.kotlin.plugin.compose to v2.4.21 (#106)
-- chore(renovate): point extends at renovate-config repo
-- chore(deps): update dependency gradle to v9.8.1 (#104)
-- chore(changelog): updating changelog
-- chore(andr
+keepsheet 0.4.3
+- chore(deps): update plugin com.android.application to v9.5.3 (#130)
+- chore(deps): update dependency gradle to v9.9.3 (#129)
+- chore(deps): update dependency androidx.compose:compose-bom to v2026.11.01 (#126)
+- chore(deps): update plugin com.diffplug.spotless to v8.12.0 (#128)
+- chore(deps): update plugin com.android.application to v9.5.2 (#127)
+- chore(deps): update dependency androidx.lifecycle:lifecycle-runtime-ktx to v2.11.1 (#124)
+- chore(
