@@ -1,3 +1,29 @@
+## 0.4.3 (2026-11-30)
+
+### Dependency updates
+
+- update plugin com.android.application to v9.5.3 (#130) ([a1755](https://github.com/tomasbjerre/keepsheet/commit/a17551bc3b8bc7c) renovate[bot])  
+- update dependency gradle to v9.9.3 (#129) ([5eb95](https://github.com/tomasbjerre/keepsheet/commit/5eb956b514fbfd4) renovate[bot])  
+- update dependency androidx.compose:compose-bom to v2026.11.01 (#126) ([f217c](https://github.com/tomasbjerre/keepsheet/commit/f217c5a421d4247) renovate[bot])  
+- update plugin com.diffplug.spotless to v8.12.0 (#128) ([0633c](https://github.com/tomasbjerre/keepsheet/commit/0633c7f93df8b1a) renovate[bot])  
+- update plugin com.android.application to v9.5.2 (#127) ([46e40](https://github.com/tomasbjerre/keepsheet/commit/46e4036c56697fb) renovate[bot])  
+- update dependency androidx.lifecycle:lifecycle-runtime-ktx to v2.11.1 (#124) ([4a287](https://github.com/tomasbjerre/keepsheet/commit/4a287cf1262086f) renovate[bot])  
+- update dependency androidx.lifecycle:lifecycle-viewmodel-compose to v2.11.1 (#125) ([f5db5](https://github.com/tomasbjerre/keepsheet/commit/f5db5bb6a52af43) renovate[bot])  
+- update dependency androidx.lifecycle:lifecycle-runtime-compose to v2.11.1 (#123) ([d594a](https://github.com/tomasbjerre/keepsheet/commit/d594a8f1de27839) renovate[bot])  
+- update camerax (core, camera2, lifecycle, view) to v1.7.0 (#122) ([8b856](https://github.com/tomasbjerre/keepsheet/commit/8b85610a3c46284) renovate[bot])  
+- update dependency org.robolectric:robolectric to v4.18.1 (#121) ([44cb5](https://github.com/tomasbjerre/keepsheet/commit/44cb51d8d132b40) renovate[bot])  
+- update plugin com.google.devtools.ksp to v2.3.14 (#119) ([2a7cf](https://github.com/tomasbjerre/keepsheet/commit/2a7cf4d5b9fb3c3) renovate[bot])  
+- update dependency gradle to v9.9.2 (#120) ([9cdc8](https://github.com/tomasbjerre/keepsheet/commit/9cdc8165760ce0e) renovate[bot])  
+- update dependency org.robolectric:robolectric to v4.18 (#118) ([9cb3f](https://github.com/tomasbjerre/keepsheet/commit/9cb3f9e24e7c65b) renovate[bot])  
+- update plugin com.github.triplet.play to v4.1.2 (#117) ([bb6e0](https://github.com/tomasbjerre/keepsheet/commit/bb6e024a7d6c291) renovate[bot])  
+- update dependency gradle to v9.9.1 (#115) ([8f416](https://github.com/tomasbjerre/keepsheet/commit/8f416fce4a4842d) renovate[bot])  
+- update plugin com.android.application to v9.5.1 (#116) ([fb389](https://github.com/tomasbjerre/keepsheet/commit/fb389ffd242516f) renovate[bot])  
+- update plugin com.diffplug.spotless to v8.11.0 (#114) ([b952c](https://github.com/tomasbjerre/keepsheet/commit/b952c165cce5fd3) renovate[bot])  
+- update dependency androidx.test.uiautomator:uiautomator to v2.4.1 (#113) ([d6a8a](https://github.com/tomasbjerre/keepsheet/commit/d6a8ac605841d84) renovate[bot])  
+- update plugin com.android.application to v9.5.0 (#112) ([41ee0](https://github.com/tomasbjerre/keepsheet/commit/41ee0306ab396b7) renovate[bot])  
+- update dependency gradle to v9.9.0 (#111) ([93d63](https://github.com/tomasbjerre/keepsheet/commit/93d6399b6e5f816) renovate[bot])  
+- update plugin com.google.devtools.ksp to v2.3.13 (#109) ([27f9f](https://github.com/tomasbjerre/keepsheet/commit/27f9fdbf7afe49b) renovate[bot])  
+- update plugin se.bjurr.gradle.update-versions to v3.0.4 (#110) ([f4076](https://github.com/tomasbjerre/keepsheet/commit/f4076277c4cbb8e) renovate[bot])  
 ## 0.4.2 (2026-10-20)
 
 ### Dependency updates
